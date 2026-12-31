@@ -1,0 +1,39 @@
+{
+  "projects": [
+    {
+      "name": "Contributor Portal",
+      "owner": "Maya Chen",
+      "status": "In progress",
+      "recentActivity": "Completed the account settings flow; accessibility review is next.",
+      "priority": "High"
+    },
+    {
+      "name": "Search Improvements",
+      "owner": "Jordan Lee",
+      "status": "On track",
+      "recentActivity": "Search relevance tests passed and the staging rollout is underway.",
+      "priority": "Medium"
+    },
+    {
+      "name": "Mobile Onboarding",
+      "owner": "Alex Rivera",
+      "status": "At risk",
+      "recentActivity": "Waiting on final copy before the team can complete usability testing.",
+      "priority": "High"
+    },
+    {
+      "name": "Design System Refresh",
+      "owner": "Sam Patel",
+      "status": "Complete",
+      "recentActivity": "Updated component guidelines and examples are now published.",
+      "priority": "Low"
+    },
+    {
+      "name": "Release Automation",
+      "owner": "Taylor Morgan",
+      "status": "In progress",
+      "recentActivity": "The release workflow is in review after a successful dry run.",
+      "priority": "Medium"
+    }
+  ]
+}
